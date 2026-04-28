@@ -10,7 +10,6 @@ The Bottomless Bag allows Drifter to hold multiple objects at the same time.
 Use the mouse wheel or configured keybinds to cycle between stored objects. The selected object is shown in the main slot of the Carousel HUD (Need Carousel HUD on, too much of a bum to add vanilla hud support).
 
 ### Stock Refresh
-Normally, Drifter gains 1 stock of her utility skill after a grab.
 - **Stock Refresh Clamping**: Limits skill recharge to your remaining empty slots.
 - **Successive Grab Refresh**: Gives you 1 stock back immediately after a successful grab if you are at 0 stocks.
 
