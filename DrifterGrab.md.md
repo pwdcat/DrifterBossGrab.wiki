@@ -2,7 +2,7 @@
 
 Grabs allows you to pick up, store, and throw entities that are ungrabbable.
 
-![Grabbing a Boss](Resources/bossgrab.gif)
+![Grabbing a Boss](https://raw.githubusercontent.com/pwdcat/DrifterBossGrab/refs/heads/main/wiki/Resources/bossgrab.gif)
 
 ### Supported Targets
 - **Bosses**: Large stage bosses (e.g. Beetle Queen, Stone Titan).
