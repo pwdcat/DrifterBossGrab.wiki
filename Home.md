@@ -2,15 +2,15 @@
 
 ## Features
 
-- [Drifter Grab](DrifterGrab.md) — Core mechanics for grabbing bosses, NPCs, environment objects, and projectiles.
-- [Bottomless Bag](BottomlessBag.md) — Multi-object storage and cycling.
-- [Persistence](Persistence.md) — Save and restore bagged objects across stages.
-- [Recovery](Recovery.md) — Return out-of-bounds objects safely.
-- [Teleporter](Teleporter.md) — Specifics for persisting the teleporter.
-- [Balance](Balance.md) — Mass scaling, penalties, formulas, and breakout mechanics.
-- [HUD](HUD.md) — Carousel UI, weight display, and damage previews.
-- [Presets](Presets.md) — Quick-start configuration profiles.
-- [Networking](Networking.md) — Multiplayer behavior and config sync.
+- [DrifterGrab](DrifterGrab.md)
+- [Bottomless Bag](BottomlessBag.md)
+- [Persistence](Persistence.md)
+- [Recovery](Recovery.md)
+- [Teleporter](Teleporter.md)
+- [Balance](Balance.md)
+- [HUD](HUD.md)
+- [Presets](Presets.md)
+- [Networking](Networking.md)
 
 ## Quick Start
 
